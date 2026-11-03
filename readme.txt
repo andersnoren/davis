@@ -3,16 +3,39 @@ Contributors: Anlino
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=anders%40andersnoren%2ese&lc=US&item_name=Free%20WordPress%20Themes%20from%20Anders%20Noren&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
 Requires at least: 4.4
 Requires PHP: 5.4
-Tested up to: 6.3
+Tested up to: 7.1
 Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+A teeny-tiny theme that can be used as a starter theme or a really lightweight blog theme.
+
+
+== Description ==
+
+Davis is a teeny-tiny WordPress theme that can be used a starter theme or a really lightweight blog theme. It consists of three PHP files and weighs in at just 36 KB, excluding the theme screenshot and font files. It features the aside post format, Block Editor support, featured images, and a responsive design. Demo: https://davis.andersnoren.se
 
 
 == Installation ==
 
 1. Upload the theme
 2. Activate the theme
+
+
+== Frequently Asked Questions ==
+
+= Where can I get support? =
+Post your question in the Davis support forum on WordPress.org: https://wordpress.org/support/theme/davis/
+
+= Where can I request a feature or report a bug? =
+Open an issue in the Davis GitHub repository: https://github.com/andersnoren/davis
+
+
+== Copyright ==
+
+Davis WordPress Theme, Copyright 2017-2026 Anders Norén
+Davis is distributed under the terms of the GNU GPL.
+
 
 == Licenses ==
 
@@ -22,6 +45,14 @@ Source: https://fonts.google.com/specimen/PT+Serif
 
 
 == Changelog ==
+
+Version 2.1.3 (2026-11-03)
+-------------------------
+- Tested with WordPress 7.1.
+- Replaced the deprecated jQuery .resize() method with .on().
+- Updated the demo URL.
+- Added the Requires at least header to style.css.
+- Added Description, FAQ, Copyright and Upgrade Notice sections to the readme.
 
 Version 2.1.2 (2023-08-28)
 -------------------------
@@ -170,3 +201,9 @@ Version 1.01 (2016-05-11)
 
 Version 1.0
 -------------------------
+
+
+== Upgrade Notice ==
+
+= 2.1.3 =
+Tested with WordPress 7.1.

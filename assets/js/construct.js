@@ -55,7 +55,7 @@ davis.intrinsicRatioEmbeds = {
 
 		resizeVideo( vidSelector );
 
-		$( window ).resize( function() {
+		$( window ).on( 'resize', function() {
 			resizeVideo( vidSelector );
 		} );
 

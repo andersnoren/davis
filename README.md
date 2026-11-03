@@ -1,6 +1,6 @@
 # Davis
 
-Davis is a teeny-tiny WordPress theme that can be used a starter theme or a really lightweight blog theme. It consists of three PHP files and weighs in at just 36 KB, excluding screenshot.png. It features the aside post format, Block Editor support, featured images, and a responsive design.
+Davis is a teeny-tiny WordPress theme that can be used a starter theme or a really lightweight blog theme. It consists of three PHP files and weighs in at just 36 KB, excluding the theme screenshot and font files. It features the aside post format, Block Editor support, featured images, and a responsive design.
 
 ![Davis](https://github.com/andersnoren/davis/blob/master/screenshot.png)
 
@@ -19,10 +19,10 @@ Keep in mind that I maintain my themes in my spare time. Even though I deeply ap
 Do you want to support the continued development of Davis? You can send me a PayPal donation [here](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=anders%40andersnoren%2ese&lc=US&item_name=Free%20WordPress%20Themes%20from%20Anders%20Noren&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted).
 
 ## Requirements
-- WordPress 4.5+
+- WordPress 4.4+
 - PHP 5.4+
 - License: [GPLv2](https://www.gnu.org/licenses/gpl-2.0.html) or later
 
 ## Resources
 - [About Davis](https://andersnoren.se/teman/davis-wordpress-theme/)
-- [Davis demo site](https://andersnoren.se/themes/davis/)
+- [Davis demo site](https://davis.andersnoren.se)
