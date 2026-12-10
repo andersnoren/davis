@@ -1,13 +1,22 @@
 # Davis
 
-Davis is a teeny-tiny WordPress theme that can be used a starter theme or a really lightweight blog theme. It consists of three PHP files and weighs in at just 36 KB, excluding the theme screenshot and font files. It features the aside post format, Block Editor support, featured images, and a responsive design.
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/davis?label=WordPress.org)](https://wordpress.org/themes/davis/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/davis)](https://wordpress.org/themes/davis/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/davis)](https://wordpress.org/support/theme/davis/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 4.4+](https://img.shields.io/badge/WordPress-4.4%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 5.4+](https://img.shields.io/badge/PHP-5.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-davis.andersnoren.se-1f1f1f)](https://davis.andersnoren.se)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=davis)
+
+Davis is a teeny-tiny WordPress theme that can be used as a starter theme or a really lightweight blog theme. It consists of three PHP files and weighs in at just 36 KB, excluding the theme screenshot and font files. It features the aside post format, Block Editor support, featured images, and a responsive design.
 
 ![Davis](https://github.com/andersnoren/davis/blob/master/screenshot.png)
 
 You can download the latest stable release of Davis [from WordPress.org](https://wordpress.org/themes/davis/).
 
 ## Installing Davis
-1. Download the latest stable version of Davis through the link above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also install it through Themes → Add New in your WordPress installation.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Davis”. You can also download it from [WordPress.org](https://wordpress.org/themes/davis/), unzip it and upload the theme folder to `wp-content/themes/`.
 2. Activate the theme.
 
 ## Contributing
